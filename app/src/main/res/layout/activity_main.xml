@@ -1,0 +1,29 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="@android:color/white">
+
+    <Button
+        android:id="@+id/btnNuevaNota"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Crear Nueva Nota"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnNotaVoz"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nota de Voz"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnNotasGuardadas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Notas Guardadas" />
+
+</LinearLayout>
